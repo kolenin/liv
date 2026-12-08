@@ -99,7 +99,7 @@ body.dark-btn .btn{color:#000}
 #app.detail .tabbar{display:none}
 .back{background:none;border:0;color:var(--accent);font:600 17px -apple-system,sans-serif;padding:6px 0;margin:2px 0 8px;cursor:pointer}
 .seg{display:flex;background:var(--accent-soft);border-radius:10px;padding:2px;margin:16px 0 12px}
-.seg button{flex:1;border:0;background:none;padding:8px 0;border-radius:8px;font:600 14px -apple-system,sans-serif;color:var(--text);cursor:pointer}
+.seg button{flex:1;border:0;background:none;padding:8px 0;border-radius:8px;font:600 13.5px -apple-system,sans-serif;color:var(--text);cursor:pointer}
 .seg button.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .st{padding:11px 16px;position:relative}
 .st+.st::before,.pl+.pl::before{content:"";position:absolute;top:0;left:16px;right:0;border-top:.5px solid var(--line)}
@@ -126,12 +126,34 @@ body.dark-btn .btn{color:#000}
 .psbar{grid-column:2 / 4;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
 .psbar i{display:block;height:100%;border-radius:2px;background:var(--accent)}
 .ps.top .rk{color:var(--accent)}
+.h2s{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px;text-align:center}
+.h2s>div{background:var(--card);border-radius:14px;padding:12px 6px}
+.h2s b{display:block;font-size:26px;font-weight:800}.h2s span{font-size:12px;color:var(--muted)}
+.h2r .date small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+.pn{font-size:12px;color:var(--muted);font-weight:600}
 .res-W{color:#34c759;font-weight:700}.res-L{color:#ff3b30;font-weight:700}
 .cd{display:flex;justify-content:center;gap:2px;margin:12px 0 6px}
 .cd em{font-style:normal;font-size:26px;font-weight:800;line-height:1.1;color:var(--muted);align-self:flex-start;padding:0 1px}
 .cd span{display:flex;flex-direction:column;align-items:center;min-width:42px;font-size:12px;color:var(--muted);font-weight:600}
 .cd b{font-size:28px;font-weight:800;letter-spacing:-.5px;font-variant-numeric:tabular-nums;color:var(--accent);line-height:1.1}
 .tab{font-size:10.5px}
+/* Player profile */
+.phead{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:22px;padding:16px}
+.pph{flex:none;width:86px;height:86px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center;font-weight:800;font-size:28px;color:var(--accent);overflow:hidden}
+.pph img{width:100%;height:100%;object-fit:cover}
+.pnm{min-width:0}.pnm .fn{color:var(--muted);font-size:15px}.pnm .sn{font-size:24px;font-weight:800;letter-spacing:-.4px;line-height:1.15}
+.pnm .mt{margin-top:6px;color:var(--muted);font-size:13.5px;line-height:1.4}.pnm .mt b{color:var(--text)}
+.pedit{border:0;background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:2px 8px;font:600 12.5px -apple-system,sans-serif;cursor:pointer;margin-left:4px}
+.pg{display:grid;grid-template-columns:44px 1fr;gap:6px 10px;padding:11px 16px;position:relative;align-items:center}
+.pg+.pg::before{content:"";position:absolute;top:0;left:16px;right:0;border-top:.5px solid var(--line)}
+.pg .acts{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;font-weight:600}
+.pg .acts span{background:var(--accent-soft);color:var(--text);border-radius:8px;padding:2px 8px}.pg .acts .none{background:none;color:var(--muted);font-weight:500;padding:0}
+.psum{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0;text-align:center}
+.psum>div{background:var(--card);border-radius:14px;padding:10px 4px}.psum b{display:block;font-size:22px;font-weight:800}.psum span{font-size:11.5px;color:var(--muted)}
+.tb{width:100%;border-collapse:collapse;font-size:14px}.tb td,.tb th{padding:9px 6px;text-align:center;font-variant-numeric:tabular-nums}.tb td:first-child,.tb th:first-child{text-align:left;padding-left:16px}
+.tb th{color:var(--muted);font-weight:600;font-size:12px}.tb tr+tr td{border-top:.5px solid var(--line)}.tb .loan{color:var(--muted);font-size:12px}
+.tr2{display:grid;grid-template-columns:48px 1fr auto;gap:10px;padding:12px 16px;align-items:center;position:relative}.tr2+.tr2::before{content:"";position:absolute;top:0;left:16px;right:0;border-top:.5px solid var(--line)}
+.tr2 .yr{color:var(--muted);font-weight:700;font-size:13px}.tr2 .fee{font-weight:800;text-align:right}.tr2 small{display:block;color:var(--muted);font-weight:400}
 /* Chips */
 .chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px 6px;padding:2px 16px 8px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
@@ -160,6 +182,17 @@ body.dark-btn .btn{color:#000}
 #lgMenu button.on{color:var(--accent);font-weight:700}
 #lgMenu button span{visibility:hidden}
 #lgMenu button.on span{visibility:visible}
+.bk{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;margin:0 -16px;padding-left:16px;padding-right:16px;scroll-snap-type:x proximity;scroll-padding-left:16px}
+.bkc{flex:none;width:228px;scroll-snap-align:start}
+.bkh{font-weight:800;font-size:15px;padding:0 4px 8px}.bkh small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.bkl{display:flex;flex-direction:column;gap:8px;max-height:62vh;overflow-y:auto}
+.bkm{background:var(--card);border-radius:12px;padding:6px 10px 4px;border:1.5px solid transparent}
+.bkm.mine{border-color:var(--accent)}
+.bkt{display:flex;align-items:center;gap:7px;padding:5px 0;font-size:14px}
+.bkt .bn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bkt .bs{font-weight:700;font-variant-numeric:tabular-nums}.bkt .bs i{font-style:normal;color:var(--muted);font-weight:500;font-size:12px}
+.bkt.win .bn,.bkt.win .bs{font-weight:800}.bkt:not(.win) .bn{color:var(--muted)}.bkm .bkt.me .bn{color:var(--text)}
+.bkd{color:var(--muted);font-size:11.5px;padding:0 0 4px 27px}.bkd:empty{display:none}
 .tr.z1{box-shadow:inset 3px 0 0 #34c759}.tr.z2{box-shadow:inset 3px 0 0 #0a84ff}.tr.z3{box-shadow:inset 3px 0 0 #ff453a}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 16px 0;color:var(--muted);font-size:12.5px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
@@ -216,7 +249,7 @@ p.foot{color:var(--muted);font-size:12.5px;margin:12px 16px 0}
   <section class="screen" id="detail">
     <button class="back" id="back">‹ Назад</button>
     <div class="hero" id="dHero"></div>
-    <div class="seg" id="seg"><button data-tab="stats">Статистика</button><button data-tab="lineups">Составы</button><button data-tab="events">События</button></div>
+    <div class="seg" id="seg"><button data-tab="stats">Статистика</button><button data-tab="lineups">Составы</button><button data-tab="events">События</button><button data-tab="h2h">H2H</button></div>
     <div id="dBody"></div>
   </section>
 
@@ -232,6 +265,13 @@ p.foot{color:var(--muted);font-size:12.5px;margin:12px 16px 0}
     <div class="chips" data-chips></div>
     <div id="resBody"></div>
     <p class="foot" id="foot2"></p>
+  </section>
+
+  <section class="screen" id="player">
+    <button class="back" id="pBack">‹ Назад</button>
+    <div class="phead" id="pHead"></div>
+    <div class="seg" id="pSeg"><button data-pt="games">Игры</button><button data-pt="career">Карьера</button><button data-pt="transfers">Переходы</button></div>
+    <div id="pBody"></div>
   </section>
 
   <section class="screen" id="pstats">
@@ -250,7 +290,7 @@ p.foot{color:var(--muted);font-size:12.5px;margin:12px 16px 0}
     <section class="screen" id="standings">
     <h1>Таблица</h1>
     <div class="lgsel"><button id="lgBtn"><span id="lgName">Премьер лига</span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div id="lgMenu"><button data-lg="eng.1">Премьер лига<span>✓</span></button><button data-lg="uefa.champions">Лига чемпионов<span>✓</span></button></div></div>
+      <div id="lgMenu"><button data-lg="eng.1">Премьер лига<span>✓</span></button><button data-lg="uefa.champions">Лига чемпионов<span>✓</span></button><button data-lg="eng.fa">Кубок Англии · сетка<span>✓</span></button><button data-lg="eng.league_cup">Кубок лиги · сетка<span>✓</span></button></div></div>
     <div class="list" id="stBody"></div>
     <div class="legend" id="stLegend"></div>
     <p class="foot" id="stFoot"></p>
@@ -560,8 +600,10 @@ function statusBlock(f,forceCd){
   const now=Date.now(), live=f.state==='in', done=f.state==='post';
   if(live) return {top:`<span class="pill ${f.ht?'':'live'}">${f.ht?'Перерыв':'LIVE'}</span><span>${cmpName(f)}</span>`,
     mid:`<div class="score">${f.hs}:${f.as}</div>${f.ht?'<div class="clock" style="color:var(--muted)">HT</div>':`<div class="clock">${f.clock||''}</div>`}`};
-  if(done){const o=outcome(f), v=`<span class="res-${o}">${{W:'Победа',D:'Ничья',L:'Поражение'}[o]}</span>`+(f.pens?' '+penText(f):'');
-    return {top:`<span class="pill">Завершён</span><span>${cmpName(f)}</span>`, mid:`<div class="score">${f.hs}:${f.as}</div><div class="sub">${v}</div>`}}
+  if(done){const o=outcome(f), cupTie=f.hs===f.as&&!f.pens&&/Кубок/.test(f.comp);
+    const v=cupTie?'':`<span class="res-${o}">${{W:'Победа',D:'Ничья',L:'Поражение'}[o]}</span>`;   // при серии пенальти победитель всегда определён — слова «Ничья» нет
+    return {top:`<span class="pill">Завершён</span><span>${cmpName(f)}</span>`,
+      mid:`<div class="score">${f.hs}:${f.as}</div>${f.pens?`<div class="sub">по пенальти <b>${f.pens[0]}:${f.pens[1]}</b></div>`:''}<div class="sub">${v}</div>`}}
   if(f.date<=now){const going=now<f.date.getTime()+130*60000;
     return {top:`<span class="pill ${going?'live':''}">${going?'Идёт':'Завершён'}</span><span>${cmpName(f)}</span>`,
       mid:`<div class="score">—:—</div><div class="sub">${going?(SOURCE==='live'?'Ждём данные о счёте':'Нет live-данных'):'Результат уточняется'}</div>`}}
@@ -603,7 +645,7 @@ function rowHTML(f,right){
 }
 const upRight=f=>f.state==='in'?`<div class="res">${f.hs}:${f.as}<span class="pill live">Live</span></div>`:
   (Date.now()>=f.date?'<span class="pill live">Идёт</span>':`<div class="time">${fmtTime(f.date)}</div>`);
-const pastRight=f=>{const o=outcome(f);return `<div class="res">${f.hs}:${f.as}<span class="badge ${o}">${{W:'В',D:'Н',L:'П'}[o]}</span></div>`};
+const pastRight=f=>{const o=outcome(f);return `<div class="res">${f.hs}:${f.as}${f.pens?`<span class="pn">(${f.pens[0]}:${f.pens[1]})</span>`:''}<span class="badge ${o}">${{W:'В',D:'Н',L:'П'}[o]}</span></div>`};
 function renderLists(){
   const past=FIXTURES.filter(f=>isPlayed(f)&&f.id!==HERO_ID).sort((a,b)=>b.date-a.date).slice(0,3);
   $('#pastHome').innerHTML=past.map(f=>rowHTML(f,pastRight(f))).join('')||'<div class="empty">Нет прошедших матчей</div>';
@@ -680,7 +722,7 @@ async function loadDetail(){
       const r=await fetch(`${host}${lg}/summary?event=${encodeURIComponent(id)}`,{cache:'no-store'});
       if(!r.ok){tried.push(`${lg}: ${r.status}`);continue}
       const j=await r.json();
-      if(j&&(j.boxscore||j.rosters||j.keyEvents||j.header||j.details)){DET.data[id]=j;DET.err[id]='';break outer}
+      if(j&&(j.boxscore||j.rosters||j.keyEvents||j.header||j.details||j.headToHeadGames)){DET.data[id]=j;DET.err[id]='';break outer}
       tried.push(`${lg}: пустой ответ`);
     }catch(e){tried.push(`${lg}: сеть/CORS`)}
   }
@@ -720,6 +762,21 @@ function parseEvents(j){
     else if(yellow) add({...e,yellow:true,player:people(k)[0]||''});
   });
   return out.sort((a,b)=>num(a.min)-num(b.min));
+}
+function parseH2H(j,f){                 // очные встречи из подробных данных ESPN
+  const groups=Array.isArray(j.headToHeadGames)?j.headToHeadGames:(Array.isArray(j.headToHead)?j.headToHead:[]);
+  const g=groups.find(x=>x&&x.team&&String(x.team.id)===TEAM_ID)||groups[0]; const evs=(g&&(g.events||g.games))||[], out=[];
+  evs.forEach(e=>{
+    const d=new Date(e.gameDate||e.date); if(isNaN(d)) return;
+    let hs=e.homeTeamScore, as=e.awayTeamScore; if(hs==null&&e.score){const m=String(e.score).match(/(\d+)\D+(\d+)/); if(m){hs=+m[1];as=+m[2]}}
+    if(hs==null||as==null) return;
+    const homeId=e.homeTeamId!=null?String(e.homeTeamId):'', meHome=homeId?homeId===TEAM_ID:e.atVs!=='@';
+    out.push({t:+d,comp:e.leagueName||e.league||'',meHome,hs:+hs,as:+as});
+  });
+  return out.sort((a,b)=>b.t-a.t);
+}
+function ownMeetings(f){                // запасной вариант: встречи с этим соперником в данных приложения
+  return FIXTURES.filter(x=>x.opp===f.opp&&x.state==='post'&&x.id!==f.id).map(x=>({t:+x.date,comp:x.comp,meHome:x.home,hs:x.hs,as:x.as,pens:x.pens||null})).sort((a,b)=>b.t-a.t);
 }
 function parseSummary(j,f){
   const pick=arr=>{const a=arr.filter(Boolean), h=a.find(x=>x.homeAway==='home'), w=a.find(x=>x.homeAway==='away'); if(h&&w) return [h,w];
@@ -774,6 +831,17 @@ function renderDetail(){
         return `<div class="ev2"><div class="l">${left?cell(e,true):''}</div><div class="m">${esc(e.min)}</div><div>${left?'':cell(e,false)}</div></div>`}).join('')+'</div>';
     return;
   }
+  if(DET.tab==='h2h'){
+    let rows=raw?parseH2H(raw,f):[], src='ESPN'; if(!rows.length){rows=ownMeetings(f); src='данные приложения (этот сезон)'}
+    const res=r=>{const my=r.meHome?r.hs:r.as, th=r.meHome?r.as:r.hs; if(my!==th) return my>th?'W':'L'; if(r.pens) return (r.meHome?r.pens[0]>r.pens[1]:r.pens[1]>r.pens[0])?'W':'L'; return 'D'};
+    if(!rows.length){body.innerHTML=`<div class="note">${raw||err?'Данных об очных встречах нет.':'Загрузка…'}</div>`;return}
+    const c={W:0,D:0,L:0}; rows.forEach(r=>c[res(r)]++); const opp=f.opp;
+    body.innerHTML=`<div class="h2s"><div><b class="res-W">${c.W}</b><span>побед ${esc(TEAM.name)}</span></div><div><b>${c.D}</b><span>ничьих</span></div><div><b class="res-L">${c.L}</b><span>побед ${esc(opp)}</span></div></div>
+      <div class="list">`+rows.map(r=>{const o=res(r), L=r.meHome?TEAM.name:opp, R=r.meHome?opp:TEAM.name, d=new Date(r.t);
+        return `<div class="row h2r"><div class="date"><b>${fmtDay(d)}</b>${fmtMon(d)}<small>${d.getFullYear()}</small></div><div class="opp"><div class="tm">${miniCrest(L)}<span>${esc(L)}</span></div><div class="tm">${miniCrest(R)}<span>${esc(R)}</span></div><small>${esc(r.comp)}</small></div>
+        <div class="res">${r.hs}:${r.as}${r.pens?`<span class="pn">(${r.pens[0]}:${r.pens[1]})</span>`:''}<span class="badge ${o}">${{W:'В',D:'Н',L:'П'}[o]}</span></div></div>`}).join('')+`</div><p class="foot">Очные встречи: ${src}. В, Н, П — с точки зрения ${esc(TEAM.name)}.</p>`;
+    return;
+  }
   if(!raw){ body.innerHTML=`<div class="note">${err?'Подробные данные недоступны ('+esc(err)+').':'Загрузка…'}</div>`; return }
   const d=parseSummary(raw,f);
   if(DET.tab==='stats'){
@@ -794,13 +862,60 @@ document.addEventListener('click',e=>{
 });
 
 
+/* ---------- Сетки кубков ---------- */
+const BR={}; ['eng.fa','eng.league_cup'].forEach(lg=>{let d=null;try{d=JSON.parse(store.get('br_'+lg)||'null')}catch(e){} BR[lg]={rounds:d,at:0,err:''}});
+function toMatch(ev){
+  const c=ev.competitions&&ev.competitions[0]; if(!c||!c.competitors||c.competitors.length<2) return null;
+  const h=c.competitors.find(x=>x.homeAway==='home')||c.competitors[0], a=c.competitors.find(x=>x.homeAway==='away')||c.competitors[1];
+  const st=(c.status||ev.status||{}).type||{}, side=x=>({n:ru((x.team&&(x.team.displayName||x.team.name))||'—'),logo:(x.team&&(x.team.logo||(x.team.logos&&x.team.logos[0]&&x.team.logos[0].href)))||'',
+    s:st.state==='pre'?null:scoreOf(x),w:x.winner===true,p:shootOf(x),me:!!(x.team&&String(x.team.id)===TEAM_ID)});
+  const notes=(c.notes||ev.notes||[]).map(n=>n.headline||n.text||'').join(' ')+' '+((ev.season&&ev.season.slug)||'');
+  const H=side(h), A=side(a), d=new Date(ev.date); if(isNaN(d)) return null;
+  return {id:String(ev.id),t:d.getTime(),state:st.state||'pre',stage:stageRU(notes),h:H,a:A,pens:(H.p!=null&&A.p!=null&&!isNaN(H.p)&&!isNaN(A.p))?[H.p,A.p]:null};
+}
+function buildRounds(ms){
+  ms.sort((x,y)=>x.t-y.t); const allStage=ms.length&&ms.every(m=>m.stage); const rounds=[];
+  if(allStage){ const by=new Map(); ms.forEach(m=>{if(!by.has(m.stage)) by.set(m.stage,[]); by.get(m.stage).push(m)}); by.forEach((arr,k)=>rounds.push({label:k,ms:arr})) }
+  else { let cur=null; ms.forEach(m=>{ if(!cur||m.t-cur.last>7*864e5){cur={label:'',ms:[],last:m.t};rounds.push(cur)} cur.ms.push(m); cur.last=m.t }); rounds.forEach((r,i)=>r.label='Раунд '+(i+1)) }
+  return rounds.map(r=>({label:r.label,ms:r.ms.map(m=>{const {t,...rest}=m; return {...rest,t}})}));
+}
+async function loadBracket(lg){
+  const B=BR[lg], C=COMPS[lg], now=new Date(), y=now.getUTCMonth()>=6?now.getUTCFullYear():now.getUTCFullYear()-1, start=Date.UTC(y,6,1), end=Date.now()+150*864e5, jobs=[];
+  for(let t=start;t<end;t+=20*864e5) jobs.push(fetchT(`${ESPN}${lg}/scoreboard?dates=${ymd(new Date(t))}-${ymd(new Date(Math.min(t+19*864e5,end)))}&limit=200`,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null));
+  try{
+    const res=await Promise.all(jobs), seen=new Map(); let ok=0;
+    res.forEach(j=>{ if(!j) return; ok++; (j.events||[]).forEach(ev=>{const m=toMatch(ev); if(m) seen.set(m.id,m)}) });
+    if(!ok) throw new Error('нет ответа ESPN'); if(!seen.size) throw new Error('в ESPN нет матчей этого кубка');
+    B.rounds=buildRounds([...seen.values()]); B.at=Date.now(); B.err=''; STANDS[lg].at=Date.now(); store.set('br_'+lg,JSON.stringify(B.rounds));
+  }catch(e){ B.err=(e&&e.message)||'ошибка' }
+  if(lg===CUR_LG) renderStandings();
+}
+function renderBracket(lg){
+  const B=BR[lg], C=COMPS[lg], box=$('#stBody'); $('#stLegend').innerHTML='';
+  let rounds=B.rounds, own=false;
+  if(!rounds){ // запасной вариант: только матчи Ливерпуля в этом кубке
+    const mine=FIXTURES.filter(f=>f.comp===C.comp).sort((a,b)=>a.date-b.date);
+    if(mine.length){ own=true; rounds=mine.map(f=>{const [L,R]=names(f); return {label:stageOf(f)||f.comp,ms:[{id:f.id,t:+f.date,state:f.state,stage:'',pens:f.pens||null,
+      h:{n:L,logo:f.home?'':f.oppLogo,s:f.hs==null?null:f.hs,w:false,me:f.home},a:{n:R,logo:f.home?f.oppLogo:'',s:f.as==null?null:f.as,w:false,me:!f.home}}]}}) }
+  }
+  if(!rounds){ box.innerHTML=`<div class="note">${B.err?'Сетка недоступна ('+esc(B.err)+').':'Загрузка сетки…'}</div>`; $('#stFoot').textContent=''; return }
+  const day=t=>new Date(t).toLocaleDateString('ru-RU',{day:'numeric',month:'short'}).replace('.','');
+  const team=(x,m,done)=>{const win=done&&((x.w)||(m.h.s!==m.a.s&&x.s>(x===m.h?m.a.s:m.h.s))||(m.pens&&(x===m.h?m.pens[0]>m.pens[1]:m.pens[1]>m.pens[0])));
+    return `<div class="bkt ${x.me?'me':''} ${win?'win':''}">${miniCrest(x.n,x.logo)}<span class="bn">${esc(x.n)}</span><span class="bs">${x.s==null?'':x.s}${m.pens&&done?` <i>(${x===m.h?m.pens[0]:m.pens[1]})</i>`:''}</span></div>`};
+  box.innerHTML='<div class="bk">'+rounds.map(r=>{const ts=r.ms.map(m=>m.t), a=Math.min(...ts), b=Math.max(...ts);
+    return `<div class="bkc"><div class="bkh">${esc(r.label)}<small>${day(a)}${b-a>864e5?' – '+day(b):''} · ${r.ms.length}</small></div><div class="bkl">`+
+      r.ms.map(m=>{const done=m.state==='post'; return `<div class="bkm ${(m.h.me||m.a.me)?'mine':''}">${team(m.h,m,done)}${team(m.a,m,done)}<div class="bkd">${m.state==='in'?'<b style="color:var(--live)">LIVE</b>':done?'':day(m.t)}</div></div>`}).join('')+'</div></div>'}).join('')+'</div>';
+  $('#stFoot').textContent=own?`Сетка пока недоступна из ESPN${B.err?' ('+B.err+')':''} — показаны только матчи Ливерпуля.`:`${C.name}: все матчи сезона по раундам (ESPN)${B.at?', обновлено '+fmtTime(new Date(B.at)):''}. Матчи Ливерпуля выделены.`;
+}
+
 /* ---------- Турнирные таблицы ---------- */
-const COMPS={'eng.1':{name:'Премьер лига'},'uefa.champions':{name:'Лига чемпионов',zones:true}};
+const COMPS={'eng.1':{name:'Премьер лига'},'uefa.champions':{name:'Лига чемпионов',zones:true},'eng.fa':{name:'Кубок Англии',cup:true,comp:'Кубок Англии'},'eng.league_cup':{name:'Кубок лиги',cup:true,comp:'Кубок лиги'}};
 const STANDS={};                       // lg -> {rows, at, err}
 Object.keys(COMPS).forEach(lg=>{let rows=null;try{rows=JSON.parse(store.get('st_'+lg)||'null')}catch(e){}STANDS[lg]={rows,at:0,err:''}});
 let CUR_LG=store.get('lg'); if(!COMPS[CUR_LG]) CUR_LG='eng.1';
 
 async function loadStandings(lg=CUR_LG){
+  if(COMPS[lg].cup) return loadBracket(lg);
   const S=STANDS[lg];
   try{
     const r=await fetchT(`https://site.api.espn.com/apis/v2/sports/soccer/${lg}/standings`,{cache:'no-store'});
@@ -823,7 +938,8 @@ async function loadStandings(lg=CUR_LG){
 function renderStandings(){
   const box=$('#stBody'); if(!box) return;
   const lg=CUR_LG, S=STANDS[lg], C=COMPS[lg];
-  $('#lgName').textContent=C.name;
+  $('#lgName').textContent=C.name; box.className=C.cup?'':'list';
+  if(C.cup){ renderBracket(lg); return }
   document.querySelectorAll('#lgMenu button').forEach(b=>b.classList.toggle('on',b.dataset.lg===lg));
   const lgd=$('#stLegend');
   if(!S.rows){box.innerHTML=`<div class="note">${S.err?'Таблица недоступна ('+esc(S.err)+').':'Загрузка…'}</div>`;$('#stFoot').textContent='';lgd.innerHTML='';return}
@@ -903,6 +1019,7 @@ const DEFAULT_VALUES={"isak": 106, "szoboszlai": 105, "barcola": 100, "jacquet":
 let VAL_ASOF='ноябрь 2026 (FootballTransfers)', VAL_AT=0, VAL_MSG='';
 let VUSER={}; try{VUSER=JSON.parse(store.get('vals_user')||'{}')}catch(e){}
 function setVals(vals){ SQUAD.forEach(p=>{const v=vals&&vals[p.k]; if(v!=null&&v!==''&&!isNaN(+v)) p.v=+v}) }
+const SQUAD_EN={"alisson": "Alisson Becker", "mamardashvili": "Giorgi Mamardashvili", "woodman": "Freddie Woodman", "jaros": "Vítězslav Jaroš", "gomez": "Joe Gomez", "van dijk": "Virgil van Dijk", "jacquet": "Jérémy Jacquet", "kerkez": "Milos Kerkez", "conor bradley": "Conor Bradley", "leoni": "Giovanni Leoni", "tsimikas": "Kostas Tsimikas", "frimpong": "Jeremie Frimpong", "araujo": "Ronald Araújo", "chambers": "Luke Chambers", "endo": "Wataru Endō", "wirtz": "Florian Wirtz", "szoboszlai": "Dominik Szoboszlai", "mac allister": "Alexis Mac Allister", "gravenberch": "Ryan Gravenberch", "nyoni": "Trey Nyoni", "mcconnell": "James McConnell", "isak": "Alexander Isak", "chiesa": "Federico Chiesa", "gakpo": "Cody Gakpo", "ekitike": "Hugo Ekitike", "munoz": "Víctor Muñoz", "barcola": "Bradley Barcola", "koumas": "Lewis Koumas", "ngumoha": "Rio Ngumoha", "danns": "Jayden Danns"}; SQUAD.forEach(p=>p.en=SQUAD_EN[p.k]||'');
 function applyAll(){   // порядок: встроенные → загруженные → ваши ручные
   SQUAD.forEach(p=>p.v=null); setVals(DEFAULT_VALUES);
   try{setVals(JSON.parse(store.get('vals')||'null'))}catch(e){}
@@ -950,8 +1067,9 @@ function rosterRows(j){
     const name=p.athlete&&(p.athlete.displayName||p.athlete.fullName); if(!name) return;
     const played=!!(p.starter||p.subbedIn||st.appearances>0||st.subIns>0);
     const rk=stats.find(x=>/rating/i.test(x.name)), rt=rk&&+(rk.value!=null?rk.value:rk.displayValue)>0?+(rk.value!=null?rk.value:rk.displayValue):null;
-    out.push({name,pos:(p.position&&(p.position.abbreviation||p.position.name))||'',g:st.totalGoals||st.goals||0,a:st.goalAssists||st.assists||0,
-      y:st.yellowCards||0,r:st.redCards||0,rt,m:played?1:0});
+    const saves=st.saves||0, gc=st.goalsConceded||st.goalsAgainst||0;
+    out.push({name,id:(p.athlete&&p.athlete.id)||'',pos:(p.position&&(p.position.abbreviation||p.position.name))||'',g:st.totalGoals||st.goals||0,a:st.goalAssists||st.assists||0,
+      y:st.yellowCards||0,r:st.redCards||0,rt,sv:saves,sf:st.shotsFaced||st.shotsOnTargetFaced||st.shotsOnTargetAgainst||(saves+gc),m:played?1:0});
   });
   return has?out:null;
 }
@@ -961,14 +1079,14 @@ async function loadPlayerStats(){
   try{
     const todo=[];
     FIXTURES.forEach(f=>{
-      if(!/^\d+$/.test(f.id)||!Object.values(PS_COMPS).includes(f.comp)) return;
-      if(f.state==='post'&&(!PSC[f.id]||Array.isArray(PSC[f.id]))) todo.push(f);
+      if(!/^\d+$/.test(f.id)||!(Object.values(PS_COMPS).includes(f.comp)||/Кубок/.test(f.comp))) return;
+      if(f.state==='post'&&(!PSC[f.id]||Array.isArray(PSC[f.id])||(PSC[f.id].v||0)<3)) todo.push(f);
       else if(f.state==='in'&&(!PSLIVE[f.id]||Date.now()-PSLIVE[f.id].at>45000)) todo.push(f);
     });
     for(let i=0;i<todo.length;i+=6){
       await Promise.all(todo.slice(i,i+6).map(async f=>{
         const j=await fetchSummary(f.id,f.lg); const rows=j&&rosterRows(j); if(!rows) return;
-        if(f.state==='post'){PSC[f.id]={v:2,rows}} else PSLIVE[f.id]={at:Date.now(),rows};
+        if(f.state==='post'){PSC[f.id]={v:3,rows}} else PSLIVE[f.id]={at:Date.now(),rows};
       }));
     }
     if(todo.length){ // убираем из кэша чужие/устаревшие записи и сохраняем
@@ -984,7 +1102,7 @@ function aggRows(comp){
     const e0=f.state==='post'?PSC[f.id]:PSLIVE[f.id], rows=e0&&(Array.isArray(e0)?(f.state==='in'?e0:null):(e0.rows||null)); if(!rows) return; loaded++;
     const ga=f.home?f.as:f.hs;                                   // сколько пропустил Ливерпуль в матче
     rows.forEach(r=>{const nk=norm(r.name), st=SQUAD.find(p=>nk.includes(p.k)); const key=st?st.k:nk;
-      const e=map.get(key)||{n:st?st.n:r.name,pos:st?st.pos:POS_RU(r.pos),m:0,g:0,a:0,y:0,r:0,cs:0,rs:0,rn:0,v:st?st.v:null};
+      const e=map.get(key)||{n:st?st.n:r.name,en:st?st.en:r.name,pos:st?st.pos:POS_RU(r.pos),m:0,g:0,a:0,y:0,r:0,cs:0,rs:0,rn:0,v:st?st.v:null};
       e.m+=r.m;e.g+=r.g;e.a+=r.a;e.y+=r.y||0;e.r+=r.r||0;
       if(ga===0&&r.m&&/Вратарь|Защитник/.test(e.pos)) e.cs++;     // сухой матч — для вратарей и защитников
       if(r.rt!=null){e.rs+=r.rt;e.rn++}
@@ -1033,7 +1151,8 @@ function renderPStats(){
     const v=p[key]; if(v!==prev){rank=i+1;prev=v}
     const val=v==null?'<div class="val na">н/д</div>':`<div class="val">${fmt(v)}</div>`;
     const bar=v?`<div class="psbar"><i style="width:${Math.max(3,v/max*100)}%"></i></div>`:'';
-    return `<div class="ps ${rank<=3&&v?'top':''}"${key==='v'&&p.k?` data-pk="${p.k}"`:''}><div class="rk">${v==null?'–':rank}</div><div class="nm"><b>${esc(p.n)}</b><small>${esc(p.pos)}${key==='v'?'':' · '+p.m+' '+ruPl(p.m)}</small></div>${val}${bar}</div>`}).join('');
+    const pk=p.k||('n:'+norm(p.en||p.n)); PS_ROWS[pk]=p;
+    return `<div class="ps ${rank<=3&&v?'top':''}" data-pl="${esc(pk)}"><div class="rk">${v==null?'–':rank}</div><div class="nm"><b>${esc(p.n)}</b><small>${esc(p.pos)}${key==='v'?'':' · '+p.m+' '+ruPl(p.m)}</small></div>${val}${bar}</div>`}).join('');
   foot.textContent=note;
 }
 document.addEventListener('click',e=>{
@@ -1041,6 +1160,130 @@ document.addEventListener('click',e=>{
   const ps=e.target.closest('[data-ps]'); if(ps){PS_TAB=ps.dataset.ps;store.set('pstab',PS_TAB);renderPStats()}
 });
 
+
+
+/* ---------- Профиль игрока ---------- */
+const PLR={open:false,key:null,tab:'games',prev:'home',info:null,err:''}, PS_ROWS={};
+let WPC={}; try{WPC=JSON.parse(store.get('wpc')||'{}')}catch(e){}
+const WP_TTL=7*864e5;
+const splitRu=n=>{const w=String(n||'').trim().split(/\s+/); if(w.length<2) return [n,'']; let k=w.length-1; if(['ван','де','мак','аль','да','дос','фон','ди'].includes(w[k-1].toLowerCase())) k--; return [w.slice(0,k).join(' '),w.slice(k).join(' ')]};
+const plY=n=>{n=Math.abs(n)%100;const d=n%10;return n>10&&n<20?'лет':d===1?'год':d>=2&&d<=4?'года':'лет'};
+const ageOf=b=>{if(!b) return null; const d=new Date(b), t=new Date(); let a=t.getFullYear()-d.getFullYear(); if(t.getMonth()<d.getMonth()||(t.getMonth()===d.getMonth()&&t.getDate()<d.getDate())) a--; return isNaN(a)?null:a};
+const wpJSON=url=>fetchT(url,{},15000).then(r=>{if(!r.ok) throw new Error('HTTP '+r.status); return r.json()});
+function wpClean(v){
+  v=String(v||'').replace(/<!--[\s\S]*?-->/g,'').replace(/<ref[^>]*\/>/g,'').replace(/<ref[\s\S]*?<\/ref>/g,'');
+  for(let i=0;i<4;i++) v=v.replace(/\{\{(?:nowrap|small|nobr|flagicon)\|([^{}]*)\}\}/gi,'$1').replace(/\{\{[^{}]*\}\}/g,'');
+  return v.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g,'$1').replace(/'{2,3}/g,'').replace(/&nbsp;/g,' ').replace(/<[^>]+>/g,'').trim();
+}
+function wpInfobox(wt){
+  const i=wt.search(/\{\{\s*Infobox (?:football biography|footballer)/i); if(i<0) return null;
+  let d=0,j=i; for(;j<wt.length;j++){ if(wt.startsWith('{{',j)){d++;j++} else if(wt.startsWith('}}',j)){d--;j++; if(d===0){j++;break}} }
+  const f={}; wt.slice(i,j-2).split(/\n\s*\|/).slice(1).forEach(part=>{const m=part.match(/^\s*([a-z_0-9]+)\s*=\s*([\s\S]*)$/i); if(m) f[m[1].toLowerCase()]=m[2].trim()});
+  return {f,text:wt.slice(i,j)};
+}
+const fmtFee=(cur,num,unit)=>{unit=(unit||'').toLowerCase(); return cur+num+(/^m/.test(unit)?' млн':/^b/.test(unit)?' млрд':'')};
+function wpParse(wt){
+  const ib=wpInfobox(wt), f=(ib&&ib.f)||{}, out={name:wpClean(f.name||f.full_name||f.fullname||''),pos:wpClean(f.position||''),club:wpClean(f.currentclub||''),clubs:[],national:[]};
+  const b=String(f.birth_date||'').match(/\{\{[^{}]*?(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/); if(b) out.born=b[1]+'-'+String(b[2]).padStart(2,'0')+'-'+String(b[3]).padStart(2,'0');
+  for(let i=1;i<=40;i++){ const c=f['clubs'+i]; if(!c) continue; const nm=wpClean(c).replace(/^→\s*/,'').replace(/\s*\(loan\)\s*$/i,'');
+    out.clubs.push({years:wpClean(f['years'+i]||''),club:nm,loan:/^\s*→/.test(c)||/\(loan\)/i.test(c),apps:wpClean(f['caps'+i]||''),goals:wpClean(f['goals'+i]||'')}) }
+  for(let i=1;i<=12;i++){ const c=f['nationalteam'+i]; if(!c) continue; out.national.push({team:wpClean(c),years:wpClean(f['nationalyears'+i]||''),apps:wpClean(f['nationalcaps'+i]||''),goals:wpClean(f['nationalgoals'+i]||'')}) }
+  // цены переходов: ищем в тексте статьи предложения с суммой и названием клуба
+  const prose=wpClean(ib?wt.replace(ib.text,''):wt).replace(/\{\|[\s\S]*?\|\}/g,' '), sents=prose.split(/(?<=[.!?])\s+/);
+  out.clubs.forEach(c=>{
+    const short=c.club.replace(/\b(F\.?C\.?|A\.?F\.?C\.?|C\.?F\.?|S\.?K\.?|A\.?C\.?)\b/g,'').replace(/[.]/g,'').trim().toLowerCase(); if(!short||short.length<3) return;
+    for(const t of sents){ const lt=t.toLowerCase(); if(!lt.includes(short)||!/(sign|join|transfer|move|fee|loan|deal|bought|sold)/.test(lt)) continue;
+      const m=t.match(/([£€$])\s?(\d[\d.,]*)\s?(million|m\b|billion|bn\b)?/i);
+      if(m){ c.fee=fmtFee(m[1],m[2].replace(/[.,]$/,''),m[3]); break }
+      if(/undisclosed/.test(lt)){ c.fee='не раскрыта'; break }
+      if(/free transfer|free agent|released|expiry of his contract|out of contract/.test(lt)){ c.fee='бесплатно'; break }
+    }
+    if(!c.fee&&c.loan) c.fee='аренда';
+  });
+  return out;
+}
+async function wpPlayer(en){
+  const k=norm(en), c=WPC[k]; if(c&&Date.now()-c.at<WP_TTL) return c.d;
+  const q='https://en.wikipedia.org/w/api.php?format=json&origin=*&redirects=1&';
+  const sr=await wpJSON(q+'action=query&list=search&srlimit=1&srsearch='+encodeURIComponent(en+' footballer'));
+  const title=sr.query&&sr.query.search&&sr.query.search[0]&&sr.query.search[0].title; if(!title) throw new Error('статья не найдена');
+  const [pr,im]=await Promise.all([wpJSON(q+'action=parse&prop=wikitext&page='+encodeURIComponent(title)),wpJSON(q+'action=query&prop=pageimages&pithumbsize=320&titles='+encodeURIComponent(title))]);
+  const d=wpParse((pr.parse&&pr.parse.wikitext&&pr.parse.wikitext['*'])||''); d.title=title;
+  const pages=im.query&&im.query.pages; if(pages){const pg=Object.values(pages)[0]; if(pg&&pg.thumbnail) d.photo=pg.thumbnail.source}
+  WPC[k]={at:Date.now(),d}; store.set('wpc',JSON.stringify(WPC)); return d;
+}
+function openPlayer(key){
+  const p=PS_ROWS[key]||SQUAD.find(x=>x.k===key); if(!p) return;
+  PLR.open=true; PLR.key=key; PLR.tab='games'; PLR.info=null; PLR.err=''; PLR.p=p;
+  PLR.prev=(document.querySelector('.screen.active')||{}).id||'pstats'; if(PLR.prev==='player') PLR.prev='pstats';
+  document.querySelectorAll('.screen').forEach(sc=>sc.classList.toggle('active',sc.id==='player')); $('#app').classList.add('detail'); $('#player').scrollTop=0;
+  renderPlayer();
+  const en=p.en||(SQUAD.find(x=>x.k===p.k)||{}).en||p.n;
+  wpPlayer(en).then(d=>{ if(PLR.key===key){PLR.info=d;renderPlayer()} }).catch(e=>{ if(PLR.key===key){PLR.err=(e&&e.message)||'ошибка';renderPlayer()} });
+}
+function closePlayer(){PLR.open=false;$('#app').classList.remove('detail');switchTab(PLR.prev)}
+function plrRows(){   // матчи сезона, в которых играл игрок
+  const key=PLR.key, nk=key.startsWith('n:')?key.slice(2):key, out=[];
+  FIXTURES.filter(f=>f.state==='post'||f.state==='in').sort((a,b)=>b.date-a.date).forEach(f=>{
+    const e0=f.state==='post'?PSC[f.id]:PSLIVE[f.id], rows=e0&&(Array.isArray(e0)?e0:e0.rows); if(!rows) return;
+    const r=rows.find(x=>{const n=norm(x.name); return key.startsWith('n:')?n===nk:n.includes(key)}); if(r&&(r.m||r.g||r.a)) out.push({f,r});
+  });
+  return out;
+}
+const catOf=c=>c==='Премьер лига'?'Чемпионат':/Кубок/.test(c)?'Кубки':/Лига (чемпионов|Европы|конференций)/.test(c)?'Международные клубные турниры':/мир/i.test(c)?'КЧМ':'Прочие';
+function renderPlayer(){
+  if(!PLR.open) return;
+  const p=PLR.p, sq=SQUAD.find(x=>x.k===p.k)||p, [fn,sn]=splitRu(p.n), d=PLR.info, age=d&&ageOf(d.born);
+  const ini=(fn[0]||'')+(sn[0]||'');
+  $('#pHead').innerHTML='<div class="pph">'+(d&&d.photo?'<img src="'+esc(d.photo)+'" alt="" onerror="this.remove()">':esc(ini))+'</div>'+
+    '<div class="pnm"><div class="fn">'+esc(fn)+'</div><div class="sn">'+esc(sn||fn)+'</div><div class="mt">'+
+    (age!=null?'<b>'+age+' '+plY(age)+'</b> · ':'')+esc(p.pos||'')+(d&&d.club?' · '+esc(d.club):'')+'<br>'+(PLR.err&&!d?'Данные профиля недоступны: '+esc(PLR.err)+'<br>':(!d?'Загружаем профиль…<br>':''))+
+    (sq.k?'Стоимость: <b>'+(sq.v==null?'н/д':'€'+String(sq.v).replace('.',',')+' млн')+'</b><button class="pedit" id="pEditVal">✎</button>':'')+'</div></div>';
+  document.querySelectorAll('#pSeg button').forEach(b=>b.classList.toggle('on',b.dataset.pt===PLR.tab));
+  const body=$('#pBody'), gk=/Вратарь/.test(p.pos||'');
+  if(PLR.tab==='games'){
+    const rows=plrRows(); if(!rows.length){body.innerHTML='<div class="note">Матчи ещё загружаются или игрок не выходил на поле.</div>';return}
+    const S=rows.reduce((a,{r})=>({m:a.m+(r.m||0),g:a.g+r.g,a:a.a+r.a,sv:a.sv+(r.sv||0),sf:a.sf+(r.sf||0)}),{m:0,g:0,a:0,sv:0,sf:0});
+    const total=FIXTURES.filter(f=>(f.state==='post'||f.state==='in')&&/^\d+$/.test(f.id)).length;
+    body.innerHTML='<div class="psum"><div><b>'+S.m+'</b><span>матчей</span></div>'+(gk?'<div><b>'+S.sv+'</b><span>сейвов</span></div><div><b>'+S.sf+'</b><span>ударов в створ</span></div><div><b>'+S.g+'</b><span>голов</span></div>'
+      :'<div><b>'+S.g+'</b><span>голов</span></div><div><b>'+S.a+'</b><span>передач</span></div><div><b>'+rows.reduce((a,{r})=>a+r.y+r.r,0)+'</b><span>карточек</span></div>')+'</div><div class="list">'+
+      rows.map(({f,r})=>{const [L,R]=names(f), dd=f.date, sc=f.hs==null?'':f.hs+':'+f.as+(f.pens?' ('+f.pens[0]+':'+f.pens[1]+')':''), a=[];
+        if(r.g) a.push('<span>⚽ '+r.g+'</span>'); if(r.a) a.push('<span>👟 '+r.a+' перед.</span>'); if(r.y) a.push('<span>🟨 '+r.y+'</span>'); if(r.r) a.push('<span>🟥 '+r.r+'</span>');
+        if(gk) a.push('<span>🧤 сейвов: '+(r.sv||0)+' · в створ: '+(r.sf||0)+'</span>');
+        return '<div class="pg"><div class="date"><b>'+fmtDay(dd)+'</b>'+fmtMon(dd)+'</div><div class="opp"><div class="tm">'+miniCrest(L,logos(f)[0])+'<span>'+esc(L)+' '+esc(sc)+'</span></div><div class="tm">'+miniCrest(R,logos(f)[1])+'<span>'+esc(R)+'</span></div><small>'+esc(cmpName(f))+'</small></div>'+
+        '<div class="acts">'+(a.length?a.join(''):'<span class="none">без голевых действий</span>')+'</div></div>'}).join('')+'</div><p class="foot">Все матчи сезона 2026/27, учтено '+rows.length+' из '+total+'. Данные составов ESPN.</p>';
+    return;
+  }
+  if(PLR.tab==='career'){
+    let h='';
+    if(d&&d.clubs.length) h+='<h2>Чемпионат · клубы</h2><div class="list"><table class="tb"><tr><th>Клуб</th><th>Годы</th><th>Игры</th><th>Голы</th></tr>'+d.clubs.map(c=>'<tr><td>'+esc(c.club)+(c.loan?' <span class="loan">аренда</span>':'')+'</td><td>'+esc(c.years)+'</td><td>'+esc(c.apps)+'</td><td>'+esc(c.goals)+'</td></tr>').join('')+'</table></div>';
+    else if(!d) h+='<div class="note">'+(PLR.err?'Карьера недоступна: '+esc(PLR.err):'Загружаем…')+'</div>';
+    if(d&&d.national.length) h+='<h2>Сборная</h2><div class="list"><table class="tb"><tr><th>Команда</th><th>Годы</th><th>Игры</th><th>Голы</th></tr>'+d.national.map(c=>'<tr><td>'+esc(c.team)+'</td><td>'+esc(c.years)+'</td><td>'+esc(c.apps)+'</td><td>'+esc(c.goals)+'</td></tr>').join('')+'</table></div>';
+    const cats={'Чемпионат':null,'Кубки':null,'Международные клубные турниры':null,'КЧМ':null}; Object.keys(cats).forEach(k=>cats[k]={m:0,g:0,a:0,y:0,r:0});
+    plrRows().forEach(({f,r})=>{const c=cats[catOf(f.comp)]; if(c){c.m+=r.m||0;c.g+=r.g;c.a+=r.a;c.y+=r.y;c.r+=r.r}});
+    h+='<h2>Сезон 2026/27 по турнирам</h2><div class="list"><table class="tb"><tr><th>Турнир</th><th>И</th><th>Г</th><th>П</th><th>ЖК</th><th>КК</th></tr>'+
+      Object.entries(cats).map(([k,c])=>'<tr><td>'+esc(k)+(k==='Международные клубные турниры'?'<br><span class="loan">ЛЧ, ЛЕ, ЛК</span>':k==='КЧМ'?'<br><span class="loan">Клубный чемпионат мира</span>':'')+'</td><td>'+c.m+'</td><td>'+c.g+'</td><td>'+c.a+'</td><td>'+c.y+'</td><td>'+c.r+'</td></tr>').join('')+'</table></div>'+
+      '<p class="foot">Клубная и сборная карьера — по статье игрока в Википедии (там указаны только матчи и голы чемпионатов и сборной). Разбивка по кубкам и международным турнирам за прошлые сезоны недоступна: бесплатного источника нет. Текущий сезон считается автоматически по данным ESPN; КЧМ показывается, если ESPN его отдаёт.</p>';
+    body.innerHTML=h; return;
+  }
+  if(!d){body.innerHTML='<div class="note">'+(PLR.err?'Переходы недоступны: '+esc(PLR.err):'Загружаем…')+'</div>';return}
+  const cl=d.clubs, rows=[];
+  for(let i=cl.length-1;i>=1;i--){ const y=(cl[i].years.match(/\d{4}/)||[''])[0]; rows.push('<div class="tr2"><div class="yr">'+esc(y)+'</div><div><b>'+esc(cl[i-1].club)+' → '+esc(cl[i].club)+'</b><small>'+(cl[i].loan?'временный переход':'трансфер')+'</small></div><div class="fee">'+esc(cl[i].fee||'—')+'</div></div>') }
+  body.innerHTML=rows.length?'<div class="list">'+rows.join('')+'</div><p class="foot">Цены выбираются из текста статьи в Википедии и могут быть неполными или неточными («—» — сумма не найдена). Transfermarkt автоматически подключить нельзя.</p>':'<div class="note">Переходов не найдено.</div>';
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('#pBack')){closePlayer();return}
+  const pt=e.target.closest('#pSeg button'); if(pt){PLR.tab=pt.dataset.pt;renderPlayer();return}
+  if(e.target.closest('#pEditVal')){ const p=SQUAD.find(x=>x.k===PLR.p.k); if(!p) return;
+    const ans=prompt(p.n+': стоимость, млн € (пусто — убрать ручное значение)',p.v==null?'':String(p.v).replace('.',',')); if(ans===null) return;
+    const t=ans.trim().replace(',','.'); if(t==='') delete VUSER[p.k]; else if(!isNaN(+t)&&+t>=0) VUSER[p.k]=+t; else return;
+    store.set('vals_user',JSON.stringify(VUSER)); applyAll(); renderPlayer(); renderPStats(); return }
+  if(PLR.open||DET.open) return;
+  const pl=e.target.closest('[data-pl]'); if(pl) openPlayer(pl.dataset.pl);
+});
+$('#vUrl').onchange=e=>{const v=e.target.value.trim(); VALUES_URL=v||'values.json'; store.set('valuesUrl',v); loadValues(true)};
+$('#vReload').onclick=()=>{VAL_MSG='Обновляем…';renderPStats();loadValues(true)};
+$('#vReset').onclick=()=>{VUSER={};store.set('vals_user','{}');applyAll();VAL_MSG='Ручные значения сброшены';renderPStats()};
 
 /* ---------- Навигация ---------- */
 function switchTab(id){
